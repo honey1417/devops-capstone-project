@@ -1,4 +1,5 @@
 # devops-capstone-project
+![Build Status](https://github.com/honey1417/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
 
 Project Description
 
